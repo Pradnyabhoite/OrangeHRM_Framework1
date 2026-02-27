@@ -1,0 +1,22 @@
+2026-02-27 16:12:03,126 - INFO - Entering username
+2026-02-27 16:12:03,126 - INFO - Entering username
+2026-02-27 16:12:03,126 - INFO - Entering text 'Admin' into element: ('name', 'username')
+2026-02-27 16:12:03,126 - INFO - Entering text 'Admin' into element: ('name', 'username')
+2026-02-27 16:12:03,127 - INFO - Waiting for element: ('name', 'username')
+2026-02-27 16:12:03,127 - INFO - Waiting for element: ('name', 'username')
+2026-02-27 16:12:06,748 - INFO - Entering password
+2026-02-27 16:12:06,748 - INFO - Entering password
+2026-02-27 16:12:06,749 - INFO - Entering text 'admin123' into element: ('name', 'password')
+2026-02-27 16:12:06,749 - INFO - Entering text 'admin123' into element: ('name', 'password')
+2026-02-27 16:12:06,750 - INFO - Waiting for element: ('name', 'password')
+2026-02-27 16:12:06,750 - INFO - Waiting for element: ('name', 'password')
+2026-02-27 16:12:07,221 - INFO - Clicking login button
+2026-02-27 16:12:07,221 - INFO - Clicking login button
+2026-02-27 16:12:07,221 - INFO - Clicking on element: ('xpath', "//button[@type='submit']")
+2026-02-27 16:12:07,221 - INFO - Clicking on element: ('xpath', "//button[@type='submit']")
+2026-02-27 16:12:07,222 - INFO - Waiting for element: ('xpath', "//button[@type='submit']")
+2026-02-27 16:12:07,222 - INFO - Waiting for element: ('xpath', "//button[@type='submit']")
+2026-02-27 16:12:13,698 - INFO - Verifying dashboard URL
+2026-02-27 16:12:13,698 - INFO - Verifying dashboard URL
+2026-02-27 16:12:13,767 - INFO - Closing browser
+2026-02-27 16:12:13,767 - INFO - Closing browser

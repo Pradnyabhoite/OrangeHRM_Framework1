@@ -1,0 +1,23 @@
+2026-02-27 16:11:26,312 - INFO - Starting browser setup
+2026-02-27 16:11:26,313 - INFO - ====== WebDriver manager ======
+2026-02-27 16:11:30,456 - INFO - Get LATEST chromedriver version for google-chrome
+2026-02-27 16:11:32,495 - INFO - Get LATEST chromedriver version for google-chrome
+2026-02-27 16:11:33,878 - INFO - Get LATEST chromedriver version for google-chrome
+2026-02-27 16:11:36,942 - INFO - WebDriver version 145.0.7632.117 selected
+2026-02-27 16:11:36,956 - INFO - Modern chrome version https://storage.googleapis.com/chrome-for-testing-public/145.0.7632.117/win32/chromedriver-win32.zip
+2026-02-27 16:11:36,956 - INFO - About to download new driver from https://storage.googleapis.com/chrome-for-testing-public/145.0.7632.117/win32/chromedriver-win32.zip
+2026-02-27 16:11:38,337 - INFO - Driver downloading response is 200
+2026-02-27 16:11:46,280 - INFO - Get LATEST chromedriver version for google-chrome
+2026-02-27 16:11:48,173 - INFO - Driver has been saved in cache [C:\Users\abc\.wdm\drivers\chromedriver\win64\145.0.7632.117]
+2026-02-27 16:12:03,113 - INFO - Navigated to URL: https://opensource-demo.orangehrmlive.com/web/index.php/auth/login
+2026-02-27 16:12:03,126 - INFO - Entering username
+2026-02-27 16:12:03,126 - INFO - Entering text 'Admin' into element: ('name', 'username')
+2026-02-27 16:12:03,127 - INFO - Waiting for element: ('name', 'username')
+2026-02-27 16:12:06,748 - INFO - Entering password
+2026-02-27 16:12:06,749 - INFO - Entering text 'admin123' into element: ('name', 'password')
+2026-02-27 16:12:06,750 - INFO - Waiting for element: ('name', 'password')
+2026-02-27 16:12:07,221 - INFO - Clicking login button
+2026-02-27 16:12:07,221 - INFO - Clicking on element: ('xpath', "//button[@type='submit']")
+2026-02-27 16:12:07,222 - INFO - Waiting for element: ('xpath', "//button[@type='submit']")
+2026-02-27 16:12:13,698 - INFO - Verifying dashboard URL
+2026-02-27 16:12:13,767 - INFO - Closing browser
